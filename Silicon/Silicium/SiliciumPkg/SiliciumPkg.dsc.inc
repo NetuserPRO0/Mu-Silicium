@@ -250,6 +250,7 @@
   # SMBIOS Libraries
   #
   SmBiosTableLib|SiliciumNullPkg/Library/SmBiosTableLibNull/SmBiosTableLibNull.inf
+  SmBiosDeviceTableLib|SiliciumNullPkg/Library/SmBiosDeviceTableLibNull/SmBiosDeviceTableLibNull.inf
 
   #
   # Storage Libraries

@@ -1,0 +1,14 @@
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = SmBiosDeviceTableLibNull
+  FILE_GUID                      = AA7007BF-7C47-4AA3-B317-498DE634F77D
+  MODULE_TYPE                    = DXE_DRIVER
+  VERSION_STRING                 = 1.0
+  LIBRARY_CLASS                  = SmBiosDeviceTableLib|DXE_DRIVER
+
+[Sources]
+  SmBiosDeviceTableNull.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  SiliciumPkg/SiliciumPkg.dec

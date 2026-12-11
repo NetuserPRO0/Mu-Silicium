@@ -19,6 +19,7 @@
 #include <Library/EfiMemoryMapUtilsLib.h>
 #include <Library/MemoryAllocationLib.h>
 #include <Library/SmBiosTableLib.h>
+#include <Library/SmBiosDeviceTableLib.h>
 #include <Library/BaseMemoryLib.h>
 #include <Library/PrintLib.h>
 #include <Library/BaseLib.h>
@@ -485,6 +486,9 @@ SmBiosCleanUp (IN OUT EFI_SMBIOS_TABLES *SmBiosTables)
 
   // Do Platform Specific Clean Up
   PlatformSmBiosCleanUp (SmBiosTables);
+
+  // Do Device Specific Clean Up
+  DeviceSmBiosCleanUp (SmBiosTables);
 }
 
 EFI_STATUS
@@ -523,6 +527,9 @@ SmBiosTableDriverEntry (
 
   // Apply Platform Specific Updates
   PlatformUpdateSmBiosTables (&SmBiosTables);
+
+  // Apply Device Specific Updates
+  DeviceUpdateSmBiosTables (&SmBiosTables);
 
   // Register SMBIOS Tables
   RegisterSmBiosTables ();

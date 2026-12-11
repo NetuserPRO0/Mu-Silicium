@@ -23,6 +23,7 @@
   UefiDriverEntryPoint
   MemoryAllocationLib
   SmBiosTableLib
+  SmBiosDeviceTableLib
   BaseMemoryLib
   PrintLib
   BaseLib
