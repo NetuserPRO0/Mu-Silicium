@@ -1,0 +1,24 @@
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = SmBiosDeviceTableLib
+  FILE_GUID                      = 7AE8E7A0-C870-4D7A-AD31-5783FAF15DD6
+  MODULE_TYPE                    = DXE_DRIVER
+  VERSION_STRING                 = 1.0
+  LIBRARY_CLASS                  = SmBiosDeviceTableLib|DXE_DRIVER
+  CONSTRUCTOR                    = SmBiosDeviceTablesLibConstructor
+
+[Sources]
+  SmBiosDeviceTable.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  ArmPlatformPkg/ArmPlatformPkg.dec
+  SiliciumPkg/SiliciumPkg.dec
+  QcomPkg/QcomPkg.dec
+
+[LibraryClasses]
+  BaseLib
+  UefiBootServicesTableLib
+
+[Protocols]
+  gEfiSMEMProtocolGuid
