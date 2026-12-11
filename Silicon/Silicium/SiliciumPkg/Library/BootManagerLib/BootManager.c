@@ -8,6 +8,7 @@
 #include <Library/PcdLib.h>
 #include <Library/DebugLib.h>
 #include <Library/AcpiTableUpdateLib.h>
+#include <Library/AcpiDeviceTableUpdateLib.h>
 #include <Library/DeviceBootManagerLib.h>
 #include <Library/PlatformBootManagerLib.h>
 #include <Library/UefiRuntimeServicesTableLib.h>
@@ -239,6 +240,9 @@ PlatformBootManagerBdsEntry ()
 
   // Update ACPI Tables
   UpdateAcpiTables ();
+
+  // Update Device Specific ACPI Tables
+  UpdateDeviceAcpiTables ();
 
   // Execute Secondary BDS Entry
   DeviceBootManagerBdsEntry ();
