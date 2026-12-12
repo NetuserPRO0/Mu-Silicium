@@ -82,11 +82,6 @@
   #
   SmBiosDeviceTableLib|oneplus_sm8150Pkg/Library/SmBiosDeviceTableLib/SmBiosDeviceTableLib.inf
 
-  #
-  # ACPI Libraries
-  #
-  AcpiDeviceTableUpdateLib|oneplus_sm8150Pkg/Library/AcpiDeviceTableUpdateLib/AcpiDeviceTableUpdateLib.inf
-
 [Components]
   #
   # ACPI Tables

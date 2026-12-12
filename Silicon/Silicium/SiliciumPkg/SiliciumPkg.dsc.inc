@@ -315,7 +315,6 @@
   # ACPI Libraries
   #
   AcpiTableUpdateLib|SiliciumNullPkg/Library/AcpiTableUpdateLibNull/AcpiTableUpdateLibNull.inf
-  AcpiDeviceTableUpdateLib|SiliciumNullPkg/Library/AcpiDeviceTableUpdateLibNull/AcpiDeviceTableUpdateLibNull.inf
   AslUpdateLib|SiliciumPkg/Library/AslUpdateLib/AslUpdateLib.inf
 
   #

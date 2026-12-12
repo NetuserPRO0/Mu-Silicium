@@ -28,7 +28,6 @@
   PcdLib
   DebugLib
   AcpiTableUpdateLib
-  AcpiDeviceTableUpdateLib
   DeviceBootManagerLib
   UefiRuntimeServicesTableLib
   UefiBootServicesTableLib
